@@ -10,11 +10,15 @@ export const Footer = () => {
                         <FaRegCopyright />
                     </label>
                     <label>
-                        {new Date().getFullYear()} Created and maintained by <a className="web-link" href="https://github.com/aop-runs" target="_blank">AnOrdinaryPerson</a>
+                        {new Date().getFullYear()} Created and maintained by <a className="web-link" href={__AUTHOR_PROFILE__} target="_blank">{__AUTHOR__}</a>
                     </label>
                     <br/>
                     <label className="shifted-footer-text">
-                        View project repository + source code <a className="web-link" href="https://github.com/aop-runs/livesplit-file-merger" target="_blank">here</a>
+                        View project repository + source code <a className="web-link" href={__PROJECT_REPOSITORY__} target="_blank">here</a>
+                    </label>
+                    <br/>
+                    <label className="shifted-footer-text">
+                        Project last updated: {__BUILD_DATE__}
                     </label>
                 </div>
             </div>

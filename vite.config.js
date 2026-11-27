@@ -7,10 +7,10 @@ export default defineConfig({
   plugins: [react()],
   define: {
     __PROJECT_NAME__: JSON.stringify("LiveSplit File Merger"),
-    __PROJECT_REPOSITORY__: JSON.stringify("https://github.com/aop-runs/livesplit-file-merger"),
-    __AUTHOR__: JSON.stringify("AnOrdinaryPerson"),
-    __AUTHOR_PROFILE__: JSON.stringify("https://github.com/aop-runs"),
-    __TINY_URL_LINK__: JSON.stringify(JSON.stringify('https://tinyurl.com/2fe8stbn')),
+    __PROJECT_REPOSITORY__: JSON.stringify("https://github.com/ordinaryrta/livesplit-file-merger"),
+    __AUTHOR__: JSON.stringify("OrdinaryRTA"),
+    __AUTHOR_PROFILE__: JSON.stringify("https://github.com/ordinaryrta"),
+    __TINY_URL_LINK__: JSON.stringify(JSON.stringify('https://tinyurl.com/hpjfm26h')),
     __BUILD_DATE__: JSON.stringify(new Date().toISOString().split("T")[0]),
   },
 })

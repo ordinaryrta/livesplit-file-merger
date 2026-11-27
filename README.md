@@ -2,7 +2,7 @@
 
 A simple React tool that allows you to combine multiple [LiveSplit](https://livesplit.org/) files from different speedruns into one big splits file that you can then download. You can use this tool for multi-game speedruns, main board/all category marathons, and even for longer categories that consist of multiple smaller ones. Everything is performed on the client-side within your web browser so nothing will ever be sent or stored onto a server.
 
-Click [here](https://aop-runs.github.io/livesplit-file-merger/) to open the tool in your browser.
+Click [here](https://ordinaryrta.github.io/livesplit-file-merger/) to open the tool in your browser.
 
 ## Features
 
@@ -33,9 +33,9 @@ Click [here](https://aop-runs.github.io/livesplit-file-merger/) to open the tool
 
 ## Contributing
 
-Want to help make this tool better? Feel free to work on an existing issue from [here](https://github.com/aop-runs/livesplit-file-merger/issues) or create a new issue relevant to the project.
+Want to help make this tool better? Feel free to work on an existing issue from [here](https://github.com/ordinaryrta/livesplit-file-merger/issues) or create a new issue relevant to the project.
 
-1. Once [forking](https://github.com/aop-runs/livesplit-file-merger/fork) your own copy of the project, you may clone it in your desired workspace by running<br>
+1. Once [forking](https://github.com/ordinaryrta/livesplit-file-merger/fork) your own copy of the project, you may clone it in your desired workspace by running<br>
 `git clone https://github.com/YOUR-USERNAME/livesplit-file-merger.git`
 2. Open the newly created project directory by running<br>
 `cd livesplit-file-merger`
